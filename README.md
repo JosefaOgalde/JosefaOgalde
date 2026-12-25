@@ -1,70 +1,34 @@
-<div align="center">
+# Josefa Ogalde Martínez
 
-# Hi, I'm Josefa Ogalde Martínez 👋
+**Ingeniera en Computación e Informática** (UNAB, Cum Laude) · Certificado Profesional IBM Data Science · Desarrollo Web, Automatización y Datos
 
-### Web Developer & Digital Solutions Specialist
+Perfil orientado a **Ingeniería de Datos, SQL, ETL, Automatización y Desarrollo Web**: pipelines reproducibles, APIs, tableros analíticos y soluciones web con alcance claro y código documentado.
 
-WordPress & WooCommerce · Responsive Web Development · Python & API/Webhook Automation · Technical SEO & QA
+## Enlaces
 
-[![Email](https://img.shields.io/badge/Email-josefa.ogalde@gmail.com-0D7A6F?style=flat&logo=gmail&logoColor=white)](mailto:josefa.ogalde@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-josefaogalde-0F4C5C?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/josefaogalde)
+- [LinkedIn](https://www.linkedin.com/in/josefaogalde/)
+- [Portafolio de servicios](https://mascotia.app/josefa)
+- [Mascotia](https://mascotia.app) — proyecto propio
+- [josefa.ogalde@gmail.com](mailto:josefa.ogalde@gmail.com)
 
-</div>
+## Proyectos destacados — Datos, SQL, ETL y BI
 
----
-
-## 🇬🇧 English
-
-I build fast, accessible websites and practical automations for small businesses, agencies and online stores. I work freelance with clear scopes, fixed quotes, documented code and post-launch support.
-
-### What I can do for you
-
-- **WordPress & WooCommerce** — custom plugins, checkout customizations, order workflows and integrations.
-- **Responsive web development** — semantic HTML, modern CSS and vanilla JavaScript; conversion-focused landing pages.
-- **Python & API / webhook automation** — lead capture, data cleaning, CRM syncs and automated reporting.
-- **Technical SEO & QA** — structured data (JSON-LD), canonical safeguards, Core Web Vitals, accessibility and test automation.
-
-### ⭐ Featured: [freelance-portfolio](https://github.com/JosefaOgalde/freelance-portfolio)
-
-Three client-ready demos with documentation and tests:
-
-| Project | What it shows |
+| Proyecto | Descripción |
 | --- | --- |
-| [**WooCommerce Order Webhook & SEO**](https://github.com/JosefaOgalde/freelance-portfolio/tree/main/01-woocommerce-order-webhook-seo) | PHP 8 plugin: custom checkout field, HMAC-SHA256 signed order webhooks, Product JSON-LD |
-| [**Conversion Landing Page**](https://github.com/JosefaOgalde/freelance-portfolio/tree/main/02-conversion-landing-page) | Responsive, accessible, SEO-ready page with ROI estimator and validated lead webhook |
-| [**Python Lead Automation**](https://github.com/JosefaOgalde/freelance-portfolio/tree/main/03-python-lead-automation) | Lead validation, deduplication, scoring, CSV export and Markdown executive report |
+| [ti-support-analytics](https://github.com/JosefaOgalde/ti-support-analytics) | Analítica de tickets de soporte TI con Data Warehouse en esquema estrella (T-SQL / SQL Server), pipeline ETL en Python con pruebas y modelo semántico + medidas DAX para Power BI. |
+| [posts-crud-api](https://github.com/JosefaOgalde/posts-crud-api) | API REST en ASP.NET Core con SQL Server y procedimientos almacenados (T-SQL). |
+| [etl-pipeline-inmobiliario](https://github.com/JosefaOgalde/etl-pipeline-inmobiliario) | Pipeline ETL en Python para extracción, transformación y carga de datos inmobiliarios. |
+| [business-analytics-dashboard](https://github.com/JosefaOgalde/business-analytics-dashboard) | Tablero analítico en Python para métricas de negocio. |
+| [robotics-data-pipeline](https://github.com/JosefaOgalde/robotics-data-pipeline) | Pipeline de datos en Python con ETL e integraciones vía APIs. |
+| [freelance-portfolio](https://github.com/JosefaOgalde/freelance-portfolio) | Soluciones web, automatizaciones en Python/APIs y demos de portafolio. |
 
-### More work
+## Stack técnico
 
-- [**business-analytics-dashboard**](https://github.com/JosefaOgalde/business-analytics-dashboard) — data visualization and business metrics.
-- [**qa-automation-framework**](https://github.com/JosefaOgalde/qa-automation-framework) — automated testing framework.
-- [**fullstack-app**](https://github.com/JosefaOgalde/fullstack-app) — full-stack web application.
+Python · SQL · SQL Server (T-SQL) · ETL · Power BI · n8n · APIs REST · Django · Next.js · React · JavaScript · WordPress · Git / GitHub
 
-### Tech stack
+## Enfoque
 
-![WordPress](https://img.shields.io/badge/WordPress-0F4C5C?style=flat&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-0D7A6F?style=flat&logo=woocommerce&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-0F4C5C?style=flat&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-0D7A6F?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-0F4C5C?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D7A6F?style=flat&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0F4C5C?style=flat&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0D7A6F?style=flat&logo=git&logoColor=white)
-
-### Let's work together
-
-📧 [josefa.ogalde@gmail.com](mailto:josefa.ogalde@gmail.com) · 💼 [linkedin.com/in/josefaogalde](https://linkedin.com/in/josefaogalde)
-
----
-
-## 🇨🇱 Español
-
-Desarrolladora web y especialista en soluciones digitales. Construyo sitios web rápidos y accesibles, y automatizaciones prácticas para pymes, agencias y tiendas online. Trabajo como freelance, con alcance claro, cotización fija, código documentado y soporte posterior a la entrega.
-
-**Servicios:** WordPress y WooCommerce (plugins a medida, checkout, flujos de pedidos) · desarrollo web responsive (HTML/CSS/JS) y landing pages de conversión · automatizaciones con Python, APIs y webhooks · SEO técnico y QA.
-
-**Destacado:** [freelance-portfolio](https://github.com/JosefaOgalde/freelance-portfolio) con 3 demos — plugin WooCommerce con webhooks firmados y SEO técnico, landing page de conversión y automatización de leads en Python.
-
-**Otros proyectos:** [business-analytics-dashboard](https://github.com/JosefaOgalde/business-analytics-dashboard) · [qa-automation-framework](https://github.com/JosefaOgalde/qa-automation-framework) · [fullstack-app](https://github.com/JosefaOgalde/fullstack-app)
-
-**Contacto:** 📧 [josefa.ogalde@gmail.com](mailto:josefa.ogalde@gmail.com) · 💼 [linkedin.com/in/josefaogalde](https://linkedin.com/in/josefaogalde)
+- Modelado y consulta de datos con SQL / T-SQL y pipelines ETL en Python.
+- Automatización de flujos e integraciones (APIs, webhooks, n8n).
+- Desarrollo web y APIs cuando el producto lo requiere.
+- Documentación y pruebas en los proyectos donde aportan claridad y mantenibilidad.
